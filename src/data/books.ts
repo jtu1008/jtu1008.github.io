@@ -40,6 +40,15 @@ export const books: Book[] = [
     status: 'reading',
   },
 
+  // ── Q4 2026 ─────────────────────────────────────────────────────────
+  {
+    title: 'Why We Sleep',
+    author: 'Matthew Walker',
+    cover: '/assets/books/why-we-sleep.jpg',
+    status: 'read',
+    date: '2026-11',
+  },
+
   // ── Q3 2026 ─────────────────────────────────────────────────────────
   {
     title: 'Atomic Habits', // English original
