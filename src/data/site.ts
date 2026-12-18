@@ -68,5 +68,5 @@ export interface DocumentLink {
 // before the PDF is added (drop the file in and it appears; no broken links).
 export const documents: DocumentLink[] = [
   { label: 'Resume', href: '/assets/Resume-jingxuantu.pdf' },
-  { label: 'Academic CV', href: '/assets/CV-long-2025-jingxuantu.pdf' },
+  { label: 'Academic CV', href: '/assets/CV-2026-jingxuantu.pdf' },
 ];

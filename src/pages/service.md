@@ -6,7 +6,7 @@ description: Professional service by Jingxuan Tu, including area chairing and re
 
 ## Area Chair
 
-- Area Chair, [ACL Rolling Review (ARR) October 2026](https://aclrollingreview.org/)
+- Area Chair, [ACL Rolling Review (ARR)](https://aclrollingreview.org/), February 2025 – Present
 
 ## Conference and Journal Reviewing
 

@@ -25,3 +25,6 @@ pnpm-debug.log*
 
 # local-only dev backlog — never push to GitHub
 BACKLOG.md
+
+# CV/resume LaTeX sources (private; includes unrelated documents)
+cv/

@@ -1,6 +1,5 @@
 // Professional history for /experience/, newest first.
-// Internship dates and titles match the Academic CV (public/assets/CV-long-2025-jingxuantu.pdf),
-// except the 2023 CodaMetrix title (the CV says Linguistics Intern). The current role postdates that CV.
+// Roles, titles, and dates match the Academic CV source (cv/cv_long_2026.tex, kept out of git).
 
 export interface Role {
   org: string;
@@ -50,7 +49,7 @@ export const internships: Role[] = [
   },
   {
     org: 'Hiscox',
-    title: 'Linguistics Intern',
+    title: 'NLP Intern',
     dates: 'August 2020 – August 2021',
     location: 'New York, NY',
     summary:
@@ -58,7 +57,7 @@ export const internships: Role[] = [
   },
   {
     org: 'Seagull Cognition',
-    title: 'Linguistics Intern',
+    title: 'NLP Intern',
     dates: 'January 2019 – July 2019',
     location: 'Concord, MA',
     summary:
