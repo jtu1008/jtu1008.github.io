@@ -26,13 +26,6 @@ export interface Book {
 export const books: Book[] = [
   // ── Currently reading ───────────────────────────────────────────────
   {
-    title: '三体', // Chinese original
-    titleAlt: 'The Three-Body Problem',
-    author: 'Liu Cixin (刘慈欣)',
-    cover: '/assets/books/three-body-problem.jpg', // Tor English edition (Ken Liu trans.)
-    status: 'reading',
-  },
-  {
     title: '呐喊', // Chinese original (short-story collection)
     titleAlt: 'Call to Arms',
     author: 'Lu Xun (鲁迅)',
@@ -41,6 +34,14 @@ export const books: Book[] = [
   },
 
   // ── Q4 2026 ─────────────────────────────────────────────────────────
+  {
+    title: '三体', // Chinese original
+    titleAlt: 'The Three-Body Problem',
+    author: 'Liu Cixin (刘慈欣)',
+    cover: '/assets/books/three-body-problem.jpg', // Tor English edition (Ken Liu trans.)
+    status: 'read',
+    date: '2026-12',
+  },
   {
     title: 'Why We Sleep',
     author: 'Matthew Walker',
