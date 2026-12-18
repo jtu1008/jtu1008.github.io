@@ -18,8 +18,10 @@ const ICONS: Record<SocialIcon | 'location', string> = {
 
 <aside class="author">
   <img class="author__avatar" src={author.avatar} alt={author.name} />
-  <h3 class="author__name">{author.name}</h3>
-  <p class="author__bio">{author.bio}</p>
+  <p class="author__name">{author.name}</p>
+  <p class="author__bio">
+    {author.bio.map((line, i) => (i === 0 ? line : [<br />, line]))}
+  </p>
 
   <p class="author__location">
     <svg viewBox="0 0 24 24" aria-hidden="true" class="author__pin"

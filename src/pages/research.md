@@ -1,9 +1,25 @@
 ---
 layout: ../layouts/PageLayout.astro
 title: Research
+description: Research by Jingxuan Tu on language understanding, reasoning, LLM evaluation, and applied AI systems, including doctoral work on Dense Paraphrasing at Brandeis University.
 ---
 
-<span style="font-size:1em">**Primary Work: Language Reasoning and Understanding through Dense Paraphrasing**</span>
+## Current Research Interests
+
+My research interests lie at the intersection of language understanding, reasoning, and applied AI systems.
+I am particularly interested in building reliable language-model-based systems that can reason over complex information and solve real-world problems.
+
+- Large Language Models and Agentic AI
+- Language Reasoning and Semantic Understanding
+- LLM Evaluation and Reliability
+- Evidence-grounded and Explainable AI
+- Applied AI Systems
+
+## Doctoral Research
+
+My doctoral research at Brandeis University, advised by Professor James Pustejovsky, centered on language reasoning and understanding.
+
+### Language Reasoning and Understanding through Dense Paraphrasing
 
 Language reasoning and understanding is a fundamental task in NLP.
 We, as humans, interpret sentences as contextualized components of a narrative or discourse,
@@ -33,7 +49,7 @@ _In Proceedings of the Annual Meeting of the Cognitive Science Society, 44 (CogS
 <span style="font-size:0.8em"> - [Competence-based Question Generation.](https://aclanthology.org/2022.coling-1.131/)
 **Tu, J.**, Rim, K., and Pustejovsky, J.
 _In Proceedings of the COLING 2022_. </span><br/>
-<span style="font-size:0.8em"> - [2022. SemEval-2022 Task 9: R2VQ – Competence-based Multimodal Question Answering.](https://aclanthology.org/2022.semeval-1.176.pdf)
+<span style="font-size:0.8em"> - [SemEval-2022 Task 9: R2VQ – Competence-based Multimodal Question Answering.](https://aclanthology.org/2022.semeval-1.176.pdf)
 **Tu, J.**, Holderness, E, Maru, M, Conia, S, Rim, K, Lynch, K, Brutti, R, Navigli, R, and Pustejovsky, J.
 _In Proceedings of the SemEval-2022. Association for Computational Linguistics_. **(🏆 Honorable Mention Best Task)** </span><br/>
 <span style="font-size:0.8em"> - [Dense Paraphrasing for Textual Enrichment.](https://aclanthology.org/2023.iwcs-1.4/)
@@ -57,16 +73,11 @@ _In Proceedings of The Sixth Workshop on Computational Models of Reference, Anap
 Zhao, J., **Tu, J.**, Du, H., and Xue, N.
 _In Proceedings of the EMNLP 2024_. </span><br/>
 
----
-
-<span style="font-size:1em">**More Work on Dense Paraphrasing**</span>
+### More Work on Dense Paraphrasing
 
 Apply DP to produce structured textual representations compatible with various data formats and knowledge representations,
 such as extending AMR with event structures, and textualizing non-verbal information.
 
-<span style="font-size:0.8em"> - Dense Paraphrasing for Multimodal Dialogue Interpretation
-**Tu, J.**, et al.
-_(Ongoing)_. </span><br/>
 <span style="font-size:0.8em"> - [GLAMR: Augmenting AMR with GL-VerbNet Event Structure.](https://aclanthology.org/2024.lrec-main.685/)
 **Tu, J.**, Obiso, T., et al.
 _In Proceedings of the LREC-COLING 2024_. </span><br/>
@@ -74,9 +85,7 @@ _In Proceedings of the LREC-COLING 2024_. </span><br/>
 Khebour, I., Lai, K., ..., **Tu, J.**, et al.
 _In Proceedings of the LREC-COLING 2024_. </span><br/>
 
----
-
-<span style="font-size:1em">**Other Interesting Projects**</span>
+### Other Projects
 
 <span style="font-size:0.8em"> - [Reproducing Neural Ensemble Classifier for Semantic Relation Extraction in Scientific Papers](https://www.aclweb.org/anthology/2020.lrec-1.684.pdf).
 Rim, K., **Tu, J.**, Lynch, K. and Pustejovsky, J.
@@ -92,6 +101,4 @@ Ide, N., Suderman, K, **Tu, J.** et al.
 _In Proceedings of the LREC 2022_. </span><br/>
 <span style="font-size:0.8em"> - [HaRMoNEE at SemEval-2024 Task 6: Tuning-based Approaches to Hallucination Recognition.](https://aclanthology.org/2024.semeval-1.191/)
 Obiso, T., **Tu, J.**, and Pustejovsky, J.
-_In Proceedings of the SemEval 2024_. **(🏆 #1 Winning Team)** </span><br/>
-
----
+_In Proceedings of the SemEval 2024_. **(🏆 First place, model-aware subtask)** </span><br/>

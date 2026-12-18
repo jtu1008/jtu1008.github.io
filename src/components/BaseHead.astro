@@ -31,7 +31,7 @@ const personLd = {
   alternateName: author.nameZh,
   url: site.url,
   image: new URL(author.avatar, site.url).href,
-  jobTitle: 'Applied Scientist',
+  jobTitle: 'Applied Scientist III',
   worksFor: {
     '@type': 'Organization',
     name: 'CodaMetrix',
@@ -39,11 +39,11 @@ const personLd = {
   },
   alumniOf: { '@type': 'CollegeOrUniversity', name: 'Brandeis University' },
   knowsAbout: [
-    'Artificial Intelligence',
-    'Natural Language Processing',
     'Large Language Models',
+    'Agentic AI',
+    'Natural Language Processing',
     'Computational Linguistics',
-    'Medical Coding',
+    'Machine Learning',
   ],
   sameAs,
 };
@@ -81,7 +81,7 @@ const personLd = {
 <meta property="og:image" content={ogImageUrl} />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content={`${author.name} — ${author.bio}`} />
+<meta property="og:image:alt" content={`${author.name} — ${author.bio.join(' · ')}`} />
 <meta property="og:locale" content="en_US" />
 
 <!-- Twitter / X -->

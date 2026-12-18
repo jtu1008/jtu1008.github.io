@@ -1,0 +1,141 @@
+---
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+import PageLayout from '../layouts/PageLayout.astro';
+import { currentRole as cur, internships } from '../data/experience';
+import { documents } from '../data/site';
+
+// Point to whichever full documents actually exist (resume first, then CV).
+const docs = documents.filter((d) => existsSync(join(process.cwd(), 'public', d.href)));
+---
+
+<PageLayout
+  title="Experience"
+  description="Professional experience of Jingxuan Tu: Applied Scientist III at CodaMetrix working on LLM-powered and agentic AI systems, with prior research internships at Amazon, CodaMetrix, Hiscox, and Seagull Cognition."
+>
+  <section class="xp xp--current">
+    <div class="xp__head">
+      <h2 class="xp__org">
+        {cur.orgUrl ? <a href={cur.orgUrl}>{cur.org}</a> : cur.org}
+      </h2>
+      <span class="xp__dates">{cur.dates}</span>
+    </div>
+    <p class="xp__role">
+      {cur.title}{cur.location && <span class="xp__loc"> · {cur.location}</span>}
+    </p>
+    <p class="xp__summary">{cur.summary}</p>
+    {
+      cur.areas && (
+        <ul class="xp__areas">
+          {cur.areas.map((a) => (
+            <li>{a}</li>
+          ))}
+        </ul>
+      )
+    }
+  </section>
+
+  <section>
+    <h2 class="xp__section">Internships</h2>
+    {
+      internships.map((r) => (
+        <div class="xp">
+          <div class="xp__head">
+            <h3 class="xp__org xp__org--small">{r.org}</h3>
+            <span class="xp__dates">{r.dates}</span>
+          </div>
+          <p class="xp__role xp__role--small">
+            {r.title}
+            {r.location && <span class="xp__loc"> · {r.location}</span>}
+          </p>
+          <p class="xp__summary xp__summary--small">{r.summary}</p>
+        </div>
+      ))
+    }
+  </section>
+
+  {
+    docs.length > 0 && (
+      <p class="xp__docs">
+        More detail in my{' '}
+        {docs.map((d, i) => [
+          i > 0 && ' and ',
+          <a href={d.href} target="_blank" rel="noopener">{d.label}</a>,
+        ])}.
+      </p>
+    )
+  }
+</PageLayout>
+
+<style>
+  .xp {
+    margin: 0 0 1.6rem;
+  }
+  .xp--current {
+    margin-bottom: 2.75rem;
+  }
+  .xp__head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.15rem 1rem;
+  }
+  :global(.page-content) .xp__org {
+    margin: 0;
+    font-size: 1.25rem;
+  }
+  :global(.page-content) .xp__org--small {
+    font-size: 1.02rem;
+  }
+  .xp__org a {
+    color: var(--color-ink);
+  }
+  .xp__org a:hover {
+    color: var(--color-mm-link);
+    text-decoration: none;
+  }
+  .xp__dates {
+    font-size: 0.85rem;
+    color: var(--color-mm-muted);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  :global(.page-content) .xp__role {
+    margin: 0.15rem 0 0.5rem;
+    font-weight: 550;
+    color: var(--color-mm-text);
+  }
+  :global(.page-content) .xp__role--small {
+    font-size: 0.95rem;
+  }
+  .xp__loc {
+    font-weight: 400;
+    color: var(--color-mm-muted);
+  }
+  :global(.page-content) .xp__summary {
+    margin: 0 0 0.6rem;
+  }
+  :global(.page-content) .xp__summary--small {
+    font-size: 0.92rem;
+    margin: 0;
+  }
+  :global(.page-content) .xp__areas {
+    margin: 0;
+    font-size: 0.95rem;
+  }
+  :global(.page-content) .xp__areas li {
+    margin: 0.2rem 0;
+  }
+  :global(.page-content) .xp__section {
+    font-size: 1.1rem;
+    margin: 0 0 1.25rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 1px solid var(--color-mm-border);
+  }
+  :global(.page-content) .xp__docs {
+    margin-top: 2.25rem;
+    font-size: 0.88rem;
+    color: var(--color-mm-muted);
+  }
+</style>

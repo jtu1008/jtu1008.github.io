@@ -111,6 +111,12 @@ const isActive = (url: string) =>
     gap: 1.5rem;
     flex-wrap: wrap;
   }
+  /* Small screens: the nav wraps to two rows; keep the rows close together. */
+  @media (max-width: 40rem) {
+    .masthead__nav {
+      gap: 0 1.1rem;
+    }
+  }
   .masthead__link {
     position: relative;
     color: var(--color-mm-muted);

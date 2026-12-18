@@ -1,0 +1,72 @@
+---
+// Compact row of document + profile links (homepage, under the bio).
+// Documents are listed in src/data/site.ts; any whose PDF is missing from
+// /public is skipped at build time, so the row never shows a broken link.
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+import { documents, social } from '../data/site';
+
+const docs = documents.filter((d) => existsSync(join(process.cwd(), 'public', d.href)));
+const profiles = social.filter((s) => s.icon === 'scholar' || s.icon === 'linkedin');
+---
+
+<ul class="profile-links" aria-label="Documents and profiles">
+  {
+    docs.map((d) => (
+      <li>
+        <a href={d.href} target="_blank" rel="noopener">
+          {d.label}
+          <span class="profile-links__meta">PDF</span>
+        </a>
+      </li>
+    ))
+  }
+  {
+    profiles.map((p) => (
+      <li>
+        <a href={p.url} target="_blank" rel="noopener noreferrer">
+          {p.label}
+        </a>
+      </li>
+    ))
+  }
+</ul>
+
+<style>
+  .profile-links {
+    list-style: none;
+    padding: 0;
+    margin: 1.5rem 0 1.75rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .profile-links li {
+    margin: 0;
+  }
+  .profile-links a {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.4rem;
+    padding: 0.3rem 0.75rem;
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: var(--color-mm-text);
+    border: 1px solid var(--color-mm-border-strong);
+    border-radius: 8px;
+    transition:
+      color 0.15s ease,
+      border-color 0.15s ease;
+  }
+  .profile-links a:hover {
+    color: var(--color-mm-link);
+    border-color: var(--color-mm-link);
+    text-decoration: none;
+  }
+  .profile-links__meta {
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    color: var(--color-mm-muted);
+  }
+</style>

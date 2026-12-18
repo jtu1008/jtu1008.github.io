@@ -1,0 +1,100 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import { publications, ME, type Publication } from '../data/publications';
+import { social } from '../data/site';
+
+const scholar = social.find((s) => s.icon === 'scholar');
+
+const years = [...new Set(publications.map((p) => p.year))].sort((a, b) => b - a);
+const byYear = (y: number) => publications.filter((p) => p.year === y);
+
+// Join authors as "A, B, and C" / "A and B"; a trailing 'et al.' stays comma-joined.
+function authorParts(p: Publication) {
+  const names = p.authors;
+  const etAl = names[names.length - 1] === 'et al.';
+  return names.map((name, i) => {
+    const isLast = i === names.length - 1;
+    const sep =
+      i === 0
+        ? ''
+        : !etAl && isLast
+          ? names.length === 2
+            ? ' and '
+            : ', and '
+          : ', ';
+    return { name, sep, me: name === ME, equal: p.equal?.includes(i) ?? false };
+  });
+}
+---
+
+<PageLayout
+  title="Publications"
+  description="Publications by Jingxuan Tu on language reasoning, semantic understanding, coreference, question answering, and LLM evaluation, at venues including ACL, EMNLP, COLING, LREC, and SemEval."
+>
+  <p class="pubs__intro">
+    {scholar && <>Also on <a href={scholar.url} target="_blank" rel="noopener noreferrer">Google Scholar</a>. </>}
+    <sup>*</sup> denotes equal contribution.
+  </p>
+
+  {
+    years.map((y) => (
+      <>
+        <h2>{y}</h2>
+        <ul class="pubs">
+          {byYear(y).map((p) => (
+            <li class="pub">
+              <span class="pub__authors">
+                {authorParts(p).map((a) => (
+                  <>
+                    {a.sep}
+                    {a.me ? <strong>{a.name}</strong> : a.name}
+                    {a.equal && <sup>*</sup>}
+                  </>
+                ))}
+              </span>{' '}
+              <a class="pub__title" href={p.url} target="_blank" rel="noopener">
+                {p.title}.
+              </a>{' '}
+              <em class="pub__venue">{p.venue}.</em>
+              {p.award && <span class="pub__award">🏆 {p.award}</span>}
+            </li>
+          ))}
+        </ul>
+      </>
+    ))
+  }
+</PageLayout>
+
+<style>
+  .pubs__intro {
+    font-size: 0.9rem;
+    color: var(--color-mm-muted);
+  }
+  .pubs__intro sup {
+    color: var(--color-mm-text);
+  }
+  :global(.page-content) .pubs {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  :global(.page-content) .pub {
+    margin: 0 0 0.95rem;
+    font-size: 0.9rem;
+    line-height: 1.55;
+  }
+  .pub__title {
+    font-weight: 550;
+  }
+  .pub__venue {
+    color: var(--color-mm-text);
+  }
+  .pub__award {
+    display: inline-block;
+    margin-left: 0.15rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--color-ink);
+    white-space: nowrap;
+  }
+</style>

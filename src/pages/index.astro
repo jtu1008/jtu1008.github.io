@@ -1,0 +1,46 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import ProfileLinks from '../components/ProfileLinks.astro';
+// No `title`: the homepage uses the bare site title and the default description.
+---
+
+<PageLayout>
+  <h1 class="home__name">Jingxuan Tu</h1>
+
+  <p>
+    I am an Applied Scientist III at <strong><a href="https://www.codametrix.com/">CodaMetrix</a></strong>,
+    where I design and develop LLM-powered and agentic AI systems for complex real-world
+    applications, particularly in healthcare.
+  </p>
+
+  <p>
+    My work spans the full lifecycle of applied AI, from problem formulation and data
+    development to model evaluation, system design, and production delivery. I am
+    particularly interested in language reasoning, reliable AI agents, and building scalable
+    AI systems that deliver meaningful real-world impact.
+  </p>
+
+  <p>
+    I received my Ph.D. in Computational Linguistics from Brandeis University, advised by
+    Professor James Pustejovsky. My <a href="/research/">academic research</a> focused on
+    semantic reasoning, language understanding, and the evaluation of language models.
+    Previously, I was an Applied Scientist Intern at Amazon. See my
+    <a href="/experience/">experience</a> and <a href="/pub/">publications</a>.
+  </p>
+
+  <ProfileLinks />
+
+  <p class="home__email"><strong>Email</strong>: tujingxuan1994 at gmail dot com</p>
+</PageLayout>
+
+<style>
+  .home__name {
+    font-size: 2rem;
+    font-weight: 650;
+    letter-spacing: -0.025em;
+    margin: 0 0 1.25rem;
+  }
+  .home__email {
+    font-size: 0.8em;
+  }
+</style>

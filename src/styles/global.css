@@ -111,6 +111,21 @@ a:hover {
 .page-content :where(h1, h2, h3, h4) {
   margin: 2rem 0 0.75rem;
 }
+/* Section headings on the academic pages (Research, Publications, Service).
+   Same look as the Reading page's shelf headings. Not applied to the blog (--wide). */
+.page-content:not(.page-content--wide) > h2 {
+  font-size: 1.1rem;
+  margin: 2.75rem 0 1.25rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--color-mm-border);
+}
+.page-content:not(.page-content--wide) > h2:first-child {
+  margin-top: 0;
+}
+.page-content:not(.page-content--wide) > h3 {
+  font-size: 1.02rem;
+  margin: 1.75rem 0 0.6rem;
+}
 .page-content hr {
   border: 0;
   border-top: 1px solid var(--color-mm-border);
@@ -136,8 +151,17 @@ a:hover {
   margin: 0 0 1.1rem;
   padding-left: 1.4rem;
 }
+.page-content ul {
+  list-style: disc;
+}
+.page-content ol {
+  list-style: decimal;
+}
 .page-content li {
   margin: 0.3rem 0;
+}
+.page-content li::marker {
+  color: var(--color-mm-muted);
 }
 .page-content blockquote {
   margin: 1.5rem 0;
