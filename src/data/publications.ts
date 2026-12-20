@@ -52,14 +52,14 @@ export const publications: Publication[] = [
     authors: ['Obiso, T.', 'Tu, J.', 'Pustejovsky, J.'],
     venue: 'SemEval 2024',
     year: 2024,
-    award: 'First place, model-aware subtask',
+    award: 'First place (team), model-aware subtask',
   },
   // 2023
   {
     title: 'Scalar Anaphora: Annotating Degrees of Coreference in Text',
     url: 'https://aclanthology.org/2023.crac-main.4/',
     authors: ['Ye, B.', 'Tu, J.', 'Rim, K.', 'Pustejovsky, J.'],
-    venue: 'CRAC 2023 (Workshop on Computational Models of Reference, Anaphora and Coreference)',
+    venue: 'CRAC Workshop at EMNLP 2023',
     year: 2023,
   },
   {
@@ -92,7 +92,7 @@ export const publications: Publication[] = [
     url: 'https://escholarship.org/uc/item/19k4w0c1#main',
     authors: ['Ye, B.', 'Tu, J.', 'Jezek, E.', 'Pustejovsky, J.'],
     equal: [0, 1],
-    venue: 'CogSci 2022 (Annual Meeting of the Cognitive Science Society, 44)',
+    venue: 'CogSci 2022',
     year: 2022,
   },
   {
@@ -125,7 +125,7 @@ export const publications: Publication[] = [
     title: 'Exploration and Discovery of the COVID-19 Literature through Semantic Visualization',
     url: 'https://aclanthology.org/2021.naacl-srw.11v2.pdf',
     authors: ['Tu, J.', 'Verhagen, M.', 'Cochran, B.H.', 'Pustejovsky, J.'],
-    venue: 'NAACL-HLT 2021 Student Research Workshop',
+    venue: 'NAACL 2021 Student Research Workshop',
     year: 2021,
   },
   {
@@ -139,7 +139,7 @@ export const publications: Publication[] = [
     title: 'COVID-19 Literature Knowledge Graph Construction and Drug Repurposing Report Generation',
     url: 'https://aclanthology.org/2021.naacl-demos.8/',
     authors: ['Wang, Q.', 'Li, M.', 'Wang, X.', '...', 'Tu, J.', 'et al.'],
-    venue: 'NAACL-HLT 2021 System Demonstrations',
+    venue: 'NAACL 2021 System Demonstrations',
     year: 2021,
     award: 'Best Demo Award',
   },
@@ -147,7 +147,7 @@ export const publications: Publication[] = [
   {
     title:
       'Identifying Clinically and Functionally Distinct Groups Among Healthy Controls and First Episode Psychosis Patients by Clustering on EEG Patterns',
-    url: 'https://pdfs.semanticscholar.org/31c6/33d67d3d8d6d7f32e16659d515b28d9eca3f.pdf',
+    url: 'https://doi.org/10.3389/fpsyt.2020.541659',
     authors: ['Qu, X.', 'Liukasemsarn, S.', 'Tu, J.', 'Higgins, A.', 'Hickey, T.', 'Hall, M.'],
     venue: 'Frontiers in Psychiatry',
     year: 2020,

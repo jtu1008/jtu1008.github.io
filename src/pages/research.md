@@ -22,15 +22,15 @@ My doctoral research at Brandeis University, advised by Professor James Pustejov
 ### Language Reasoning and Understanding through Dense Paraphrasing
 
 Language reasoning and understanding is a fundamental task in NLP.
-We, as humans, interpret sentences as contextualized components of a narrative or discourse,
-by both filling in missing information, and reasoning about event consequences.
-My work focuses on _Dense Paraphrasing (DP)_, a linguistically-motivated generic strategy for the _enrichment of the expression_ through both its lexical semantics
-and its dynamic contribution to the text in the whole narrative.
-We apply DP to advance many downstream tasks, including _question answering_, _coreference resolution_, and _event tracking_.
+Humans interpret sentences as contextualized components of a narrative or discourse,
+both filling in missing information and reasoning about event consequences.
+My doctoral work focused on _Dense Paraphrasing (DP)_, a linguistically motivated, generic strategy for the _enrichment of an expression_ through both its lexical semantics
+and its dynamic contribution to the narrative as a whole.
+We applied DP to several downstream tasks, including _question answering_, _coreference resolution_, and _event tracking_.
 
 ---
 
-<span style="font-size:1em"> 1. Apply basic DP techniques such as text densification and expansions for knowledge discovery and logical metonymy. </span>
+<span style="font-size:1em"> 1. Applied basic DP techniques, such as text densification and expansion, to knowledge discovery and logical metonymy. </span>
 
 <span style="font-size:0.8em"> - [Exploration and Discovery of the COVID-19 Literature through Semantic Visualization.](https://aclanthology.org/2021.naacl-srw.11v2.pdf)
 **Tu, J.**, Verhagen, M., Cochran, B.H., and Pustejovsky, J.
@@ -44,7 +44,7 @@ _In Proceedings of the Annual Meeting of the Cognitive Science Society, 44 (CogS
 
 ---
 
-<span style="font-size:1em"> 2. Improve the reasoning capabilities of language models on hidden semantics through question answering and paraphrase generation. </span>
+<span style="font-size:1em"> 2. Improved the reasoning of language models on implicit semantics through question answering and paraphrase generation. </span>
 
 <span style="font-size:0.8em"> - [Competence-based Question Generation.](https://aclanthology.org/2022.coling-1.131/)
 **Tu, J.**, Rim, K., and Pustejovsky, J.
@@ -61,7 +61,7 @@ _In Proceedings of the ACL 2024_. </span><br/>
 
 ---
 
-<span style="font-size:1em"> 3. Apply DP on entity and event coreference to improve downstream tasks. </span>
+<span style="font-size:1em"> 3. Applied DP to entity and event coreference to improve downstream tasks. </span>
 
 <span style="font-size:0.8em"> - [The Coreference under Transformation Labeling Dataset: Entity Tracking in Procedural Texts Using Event Models.](https://aclanthology.org/2023.findings-acl.788/)
 Rim, K.<sup>\*</sup>, **Tu, J.**<sup>\*</sup>, Ye, B., Verhagen, M., Holderness, E, and Pustejovsky, J.
@@ -75,8 +75,8 @@ _In Proceedings of the EMNLP 2024_. </span><br/>
 
 ### More Work on Dense Paraphrasing
 
-Apply DP to produce structured textual representations compatible with various data formats and knowledge representations,
-such as extending AMR with event structures, and textualizing non-verbal information.
+Applied DP to produce structured textual representations compatible with various data formats and knowledge representations,
+such as extending AMR with event structures and textualizing non-verbal information.
 
 <span style="font-size:0.8em"> - [GLAMR: Augmenting AMR with GL-VerbNet Event Structure.](https://aclanthology.org/2024.lrec-main.685/)
 **Tu, J.**, Obiso, T., et al.
@@ -101,4 +101,4 @@ Ide, N., Suderman, K, **Tu, J.** et al.
 _In Proceedings of the LREC 2022_. </span><br/>
 <span style="font-size:0.8em"> - [HaRMoNEE at SemEval-2024 Task 6: Tuning-based Approaches to Hallucination Recognition.](https://aclanthology.org/2024.semeval-1.191/)
 Obiso, T., **Tu, J.**, and Pustejovsky, J.
-_In Proceedings of the SemEval 2024_. **(🏆 First place, model-aware subtask)** </span><br/>
+_In Proceedings of the SemEval 2024_. **(🏆 First place (team), model-aware subtask)** </span><br/>

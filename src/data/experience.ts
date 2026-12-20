@@ -8,7 +8,7 @@ export interface Role {
   dates: string;
   location?: string;
   summary: string;
-  /** Short list of focus areas; used for the current role only. */
+  /** Short list of highlights; used for the current role only. Keep in sync with cv/resume_2026.tex. */
   areas?: string[];
 }
 
@@ -19,14 +19,13 @@ export const currentRole: Role = {
   dates: 'June 2025 – Present',
   location: 'Boston, MA',
   summary:
-    'I develop LLM-powered and agentic AI systems for automated medical coding, working across research, system design, evaluation, and production delivery.',
+    'I build LLM systems for automated medical coding, from research and evaluation through production delivery.',
   areas: [
-    'Agentic LLM workflows and multi-step reasoning systems',
-    'Evidence-grounded predictions and explainable AI outputs',
-    'LLM evaluation, reliability, and quality assurance',
-    'Data development and annotation strategies',
-    'End-to-end development of production AI systems',
-    'Cross-functional collaboration with engineering, product, and domain experts',
+    'An evidence-grounded LLM system for automated medical coding, developed from research through production deployment',
+    'Confidence estimation with a lightweight, self-hosted LLM that decides when a prediction can be automated, at a fraction of the previous inference cost',
+    'A multi-stage LLM pipeline for shared/split visit coding',
+    'A tool-using LLM-as-judge agent that audits diagnosis codes through evidence-grounded reasoning, deterministic verification, and iterative feedback',
+    'Evaluation methods for these systems: annotated gold sets, expert coder audits, significance testing, and cost analysis',
   ],
 };
 
@@ -37,7 +36,7 @@ export const internships: Role[] = [
     dates: 'June 2024 – September 2024',
     location: 'Boston, MA',
     summary:
-      'Conducted applied research on LLM-based information retrieval, focusing on dynamic passage extraction and reranking. Fine-tuned language models to jointly address passage extraction and retrieval quality.',
+      'Applied research on LLM-based information retrieval. Fine-tuned LLMs to perform passage extraction and relevance reranking jointly, and evaluated retrieval and ranking quality for downstream question answering.',
   },
   {
     org: 'CodaMetrix',

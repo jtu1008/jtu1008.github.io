@@ -8,7 +8,9 @@ import mdx from '@astrojs/mdx';
 export default defineConfig({
   site: 'https://jingxuantu.com',
   // User page repo serves from root, so no `base` needed.
-  integrations: [mdx(), sitemap()],
+  integrations: [mdx(), sitemap({ filter: (page) => !page.endsWith('/about/') })],
+  // The old About page duplicated the homepage; keep the URL working.
+  redirects: { '/about': '/' },
   vite: {
     plugins: [tailwindcss()],
   },
