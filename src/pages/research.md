@@ -78,6 +78,9 @@ _In Proceedings of the EMNLP 2024_. </span><br/>
 Applied DP to produce structured textual representations compatible with various data formats and knowledge representations,
 such as extending AMR with event structures and textualizing non-verbal information.
 
+<span style="font-size:0.8em"> - [Dense Paraphrasing for Multimodal Dialogue Interpretation.](https://doi.org/10.3389/frai.2024.1479905)
+**Tu, J.**, Rim, K., Ye, B., Lai, K., and Pustejovsky, J.
+_Frontiers in Artificial Intelligence, 2024_. </span><br/>
 <span style="font-size:0.8em"> - [GLAMR: Augmenting AMR with GL-VerbNet Event Structure.](https://aclanthology.org/2024.lrec-main.685/)
 **Tu, J.**, Obiso, T., et al.
 _In Proceedings of the LREC-COLING 2024_. </span><br/>
