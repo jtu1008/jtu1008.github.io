@@ -17,7 +17,73 @@ export interface Publication {
 export const ME = 'Tu, J.';
 
 export const publications: Publication[] = [
+  // 2026
+  {
+    title: 'Not All Disneys Are the Same: Making Coreference Metonymy-Aware',
+    url: 'https://aclanthology.org/2026.lrec-1.941/',
+    authors: ['Ye, B.', 'Tu, J.', 'Pustejovsky, J.'],
+    venue: 'LREC 2026',
+    year: 2026,
+  },
+  {
+    title: 'Proof of Time: A Benchmark for Evaluating Scientific Idea Judgments',
+    url: 'https://arxiv.org/abs/2601.07606',
+    authors: ['Ye, B.', 'Chen, S.', 'Tu, J.', 'Liu, C.', 'Xiong, Z.', 'Schmidgall, S.', 'Bitterman, D.S.'],
+    venue: 'arXiv preprint',
+    year: 2026,
+  },
+  // 2025
+  {
+    title: 'Enhanced Noun-Noun Compound Interpretation through Textual Enrichment',
+    url: 'https://aclanthology.org/2025.emnlp-main.1315/',
+    authors: ['Ye, B.', 'Tu, J.', 'Pustejovsky, J.'],
+    venue: 'EMNLP 2025',
+    year: 2025,
+  },
+  {
+    title: 'Beyond Benchmarks: Building a Richer Cross-Document Event Coreference Dataset with Decontextualization',
+    url: 'https://aclanthology.org/2025.naacl-long.178/',
+    authors: ['Zhao, J.', 'Tu, J.', 'Ye, B.', 'Hu, X.', 'Xue, N.', 'Pustejovsky, J.'],
+    venue: 'NAACL 2025',
+    year: 2025,
+  },
+  {
+    title: 'TRACE: Real-Time Multimodal Common Ground Tracking in Situated Collaborative Dialogues',
+    url: 'https://aclanthology.org/2025.naacl-demo.5/',
+    authors: ['VanderHoeven, H.', 'Bhalla, B.', '...', 'Tu, J.', 'et al.'],
+    venue: 'NAACL 2025 System Demonstrations',
+    year: 2025,
+  },
+  {
+    title:
+      'ProPara-CRTS: Canonical Referent Tracking for Reliable Evaluation of Entity State Tracking in Process Narratives',
+    url: 'https://aclanthology.org/2025.iwcs-main.22/',
+    authors: ['Ye, B.', 'Obiso, T.', 'Tu, J.', 'Pustejovsky, J.'],
+    venue: 'IWCS 2025',
+    year: 2025,
+  },
+  {
+    title: 'Propositional Extraction from Collaborative Naturalistic Dialogues',
+    url: 'https://jedm.educationaldatamining.org/index.php/JEDM/article/view/838',
+    authors: ['Venkatesha, V.', 'Nath, A.', '...', 'Tu, J.', 'et al.'],
+    venue: 'Journal of Educational Data Mining',
+    year: 2025,
+  },
+  {
+    title: 'Dense Paraphrasing for Improved Compositional Reasoning in NLP Tasks',
+    url: 'https://scholarworks.brandeis.edu/view/pdfCoverPage?instCode=01BRAND_INST&filePid=13534081000001921&download=true',
+    authors: ['Tu, J.'],
+    venue: 'Ph.D. Dissertation, Brandeis University',
+    year: 2025,
+  },
   // 2024
+  {
+    title: 'Dense Paraphrasing for Multimodal Dialogue Interpretation',
+    url: 'https://doi.org/10.3389/frai.2024.1479905',
+    authors: ['Tu, J.', 'Rim, K.', 'Ye, B.', 'Lai, K.', 'Pustejovsky, J.'],
+    venue: 'Frontiers in Artificial Intelligence',
+    year: 2024,
+  },
   {
     title: 'Media Attitude Detection via Framing Analysis with Events and their Relations',
     url: 'https://aclanthology.org/2024.emnlp-main.954/',
@@ -53,6 +119,14 @@ export const publications: Publication[] = [
     venue: 'SemEval 2024',
     year: 2024,
     award: 'First place (team), model-aware subtask',
+  },
+  {
+    title: 'Propositional Extraction from Natural Speech in Small Group Collaborative Tasks',
+    url: 'https://educationaldatamining.org/edm2024/proceedings/2024.EDM-long-papers.14/',
+    authors: ['Venkatesha, V.', 'Nath, A.', '...', 'Tu, J.', 'et al.'],
+    venue: 'EDM 2024',
+    year: 2024,
+    award: 'Best Student Paper',
   },
   // 2023
   {
